@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+
+  kafka-ui:
+    image: provectuslabs/kafka-ui:latest
+    container_name: meal-planner-kafka-ui
+    ports:
+      - "8090:8080"
+    environment:
+      DYNAMIC_CONFIG_ENABLED: 'true'
+    networks:
+      - meal-planner-network
+
+networks:
+  meal-planner-network:
+    external: true
+    name: mealplanner_default

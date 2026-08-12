@@ -1,0 +1,8 @@
+### Services ###
+api-gateway
+meal-planning-service
+recipe-service
+
+
+### env files ###
+*.env
